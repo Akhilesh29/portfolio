@@ -32,31 +32,31 @@ const workExperience: WorkEntry[] = [
     localSrc: "/logos/urvann.png",
     fallback: "ur",
     logoDomain: "urvann.com",
-    company: "urvann",
+    company: "Urvann",
     url: "https://www.linkedin.com/company/urvann/",
     role: "software engineer | full-time",
     period: "may 2026 – present",
-    desc: "building the tech for one of the largest online plant delivery platform in india for over 1.5m+ users.",
+    desc: "Building the tech for one of the largest online plant delivery platform in india for over 1.5m+ users.",
   },
   {
     localSrc: "/logos/dynasas-brand.png",
     fallback: "dy",
     logoDomain: "dynasas.co",
-    company: "dynasas",
+    company: "Dynasas",
     url: "https://www.linkedin.com/company/dynasas-dynasoft-applied-systems/",
     role: "software engineer | full-time",
     period: "nov 2024 – april 2026",
-    desc: "led backend engineering team of 4. built scalable backend systems and product infrastructure.",
+    desc: "Led backend engineering team of 4. built scalable backend systems and product infrastructure.",
   },
   {
     localSrc: "/logos/secureu-brand.png",
     fallback: "se",
     logoDomain: "secureu.in",
-    company: "secureu",
+    company: "Secureu",
     url: "https://www.linkedin.com/company/secureu/",
     role: "software engineering intern",
     period: "jul 2024 – oct 2024",
-    desc: "integral part of the backend and infra team, contributed to the core product features of nebula.",
+    desc: "Integral part of the backend and infra team, contributed to the core product features of nebula.",
   },
   {
     logoUrl:
@@ -64,11 +64,11 @@ const workExperience: WorkEntry[] = [
     localSrc: "/logos/open-source-global.svg",
     fallback: "os",
     logoDomain: "linkedin.com",
-    company: "open source",
+    company: "Open Source",
     url: "https://www.linkedin.com/company/open-source-projects-global/",
     role: "contributor",
     period: "jun 2023 – present",
-    desc: "contributor with open source projects global. shipping fixes, docs, and features across community projects.",
+    desc: "Contributor with open source projects global. shipping fixes, docs, and features across community projects.",
   },
 ];
 
@@ -77,8 +77,8 @@ const education = [
     localSrc: "/logos/iiit-fav.png",
     fallback: "ii",
     logoDomain: "iiitu.ac.in",
-    school: "indian institute of information technology, una",
-    degree: "b.tech · electronics & communication engineering",
+    school: "Indian Institute of Information Technology, Una",
+    degree: "B.Tech · Electronics & Communication Engineering",
     period: "2020 – 2024",
   },
 ];
@@ -108,7 +108,7 @@ export default function Home() {
         <div className="header-top">
           <div>
             <p className="hi-line">
-              hi, <span className="hi-accent">akhilesh</span> here
+              Hi, <span className="hi-accent">Akhilesh</span> Here
             </p>
           </div>
           <a
@@ -135,7 +135,7 @@ export default function Home() {
         <div className="section-label section-label-sentence">about</div>
         <div className="about-text">
           <p>
-            <span className="about-tldr">tldr;</span> i&apos;ve been building reliable and scalable software for around 2
+            <span className="about-tldr">tldr;</span> i&apos;ve been building reliable and scalable software for around 3
             years.
           </p>
           <p>

@@ -140,7 +140,7 @@ body::before {
   font-weight: 700;
   color: #ffffff;
   letter-spacing: -0.02em;
-  text-transform: lowercase;
+  text-transform: none;
   margin-bottom: 0;
   line-height: 1.25;
 }
@@ -389,6 +389,7 @@ body::before {
   font-weight: 700;
   color: #ffffff;
   font-family: var(--helvetica);
+  text-transform: none;
 }
 
 .work-link {
@@ -422,12 +423,17 @@ body::before {
   font-family: var(--helvetica);
   font-weight: 400;
   line-height: 1.6;
+  text-transform: none;
 }
 
 .edu-entry .work-company {
   font-weight: 700;
   color: #ffffff;
   font-family: var(--helvetica);
+}
+
+.edu-entry .work-role {
+  text-transform: none;
 }
 
 /* Projects */
