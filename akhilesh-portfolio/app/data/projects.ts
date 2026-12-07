@@ -9,6 +9,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "vyro",
+    name: "vyro",
+    desc: "fitness that adapts. never start over.",
+    tags: ["next.js", "typescript", "fitness"],
+    github: "https://github.com/Akhilesh29/vyro",
+    live: "https://vyro-sooty.vercel.app",
+  },
+  {
     slug: "upi-split",
     name: "upi-split",
     desc: "split the bill. skip the mdr",
