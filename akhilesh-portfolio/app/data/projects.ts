@@ -9,6 +9,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "health-research-ai",
+    name: "health research ai",
+    desc: "enter symptoms and see possible illnesses plus nearby doctors, hospitals, and medical stores.",
+    tags: ["typescript", "next.js", "postgresql", "groq-api", "docker"],
+    github: "https://github.com/Akhilesh29/Health-Research-AI",
+    live: "https://healthresearchai.dpdns.org/",
+  },
+  {
     slug: "vyro",
     name: "vyro",
     desc: "fitness that adapts. never start over.",
@@ -25,20 +33,12 @@ export const projects: Project[] = [
     live: "https://upi-split-three.vercel.app/",
   },
   {
-    slug: "health-research-ai",
-    name: "health research ai",
-    desc: "a full-stack health intelligence system using llm-driven symptom interpretation, postgresql-backed session tracking, and geolocation-based provider discovery to deliver structured clinical guidance.",
-    tags: ["typescript", "next.js", "postgresql", "groq-api", "docker"],
-    github: "https://github.com/Akhilesh29/Health-Research-AI",
-    live: "https://healthresearchai.dpdns.org/",
-  },
-  {
     slug: "work-queue",
     name: "work queue",
     desc: "a distributed background task processing system written in go. it handles job scheduling, retries, and worker orchestration at scale.",
     tags: ["golang", "redis", "queues", "background-jobs"],
     github: "https://github.com/Akhilesh29/work-queue",
-    live: "https://work-queue1.vercel.app/",
+    live: null,
   },
   {
     slug: "ride-sharing-system-design",
