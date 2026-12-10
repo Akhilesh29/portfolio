@@ -1,4 +1,5 @@
-:root {
+:root,
+html[data-theme="dark"] {
   --bg: #0a0a0a;
   --bg-2: #111111;
   --fg: #f5f5f5;
@@ -8,9 +9,37 @@
   --accent-dim: rgba(255, 255, 255, 0.1);
   --accent-glow: rgba(255, 255, 255, 0.06);
   --border: #262626;
+  --card-hover: #141414;
+  --dock-bg: rgba(28, 28, 28, 0.82);
+  --dock-border: rgba(255, 255, 255, 0.08);
+  --dock-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --scanline: rgba(0, 0, 0, 0.03);
+  --link-underline: rgba(255, 255, 255, 0.35);
+  --link-underline-hover: rgba(255, 255, 255, 0.65);
   --mono: "DM Mono", monospace;
   --sans: "DM Sans", sans-serif;
   --helvetica: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --bg: #f6f6f4;
+  --bg-2: #ffffff;
+  --fg: #141414;
+  --fg-muted: #5c5c5c;
+  --fg-dim: #8a8a8a;
+  --accent: #111111;
+  --accent-dim: rgba(0, 0, 0, 0.07);
+  --accent-glow: rgba(0, 0, 0, 0.04);
+  --border: #e4e4e0;
+  --card-hover: #efefeb;
+  --dock-bg: rgba(255, 255, 255, 0.88);
+  --dock-border: rgba(0, 0, 0, 0.1);
+  --dock-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --scanline: rgba(0, 0, 0, 0.018);
+  --link-underline: rgba(0, 0, 0, 0.3);
+  --link-underline-hover: rgba(0, 0, 0, 0.55);
+  color-scheme: light;
 }
 
 *,
@@ -26,6 +55,7 @@ html {
   overflow-x: clip;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  background: var(--bg);
 }
 
 body {
@@ -39,6 +69,7 @@ body {
   -webkit-font-smoothing: antialiased;
   text-transform: lowercase;
   overflow-x: clip;
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 a {
@@ -55,8 +86,8 @@ body::before {
     0deg,
     transparent,
     transparent 2px,
-    rgba(0, 0, 0, 0.03) 2px,
-    rgba(0, 0, 0, 0.03) 4px
+    var(--scanline) 2px,
+    var(--scanline) 4px
   );
   pointer-events: none;
   z-index: 9999;
@@ -138,7 +169,7 @@ body::before {
   font-family: var(--helvetica);
   font-size: clamp(1.35rem, 4.5vw, 1.85rem);
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   letter-spacing: -0.02em;
   text-transform: none;
   margin-bottom: 0;
@@ -146,7 +177,7 @@ body::before {
 }
 
 .hi-line .hi-accent {
-  color: #ffffff;
+  color: var(--accent);
 }
 
 /* Floating dock (bottom) */
@@ -164,12 +195,12 @@ body::before {
   gap: 4px;
   max-width: calc(100vw - max(16px, env(safe-area-inset-left, 0px)) - max(16px, env(safe-area-inset-right, 0px)));
   padding: 8px 10px;
-  background: rgba(28, 28, 28, 0.82);
+  background: var(--dock-bg);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--dock-border);
+  box-shadow: var(--dock-shadow);
 }
 
 .nav-dock-item {
@@ -179,18 +210,21 @@ body::before {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  color: #f5f5f5;
+  color: var(--fg);
+  background: transparent;
+  border: none;
+  cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
 .nav-dock-item:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
+  background: var(--accent-dim);
+  color: var(--accent);
 }
 
 .nav-dock-item-active {
-  background: rgba(255, 255, 255, 0.12);
-  color: #ffffff;
+  background: var(--accent-dim);
+  color: var(--accent);
 }
 
 /* Section */
@@ -202,7 +236,7 @@ body::before {
   font-size: 11px;
   letter-spacing: 0.15em;
   text-transform: lowercase;
-  color: #ffffff;
+  color: var(--accent);
   font-family: var(--helvetica);
   font-weight: 700;
   margin-bottom: 20px;
@@ -244,19 +278,19 @@ body::before {
   font-family: var(--helvetica);
   font-size: 15px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, 0.35);
+  text-decoration-color: var(--link-underline);
   text-underline-offset: 4px;
   transition: text-decoration-color 0.2s;
 }
 
 .about-projects-link:hover {
-  text-decoration-color: rgba(255, 255, 255, 0.65);
+  text-decoration-color: var(--link-underline-hover);
 }
 
 .about-tldr {
-  color: #ffffff;
+  color: var(--accent);
   font-family: var(--helvetica);
   font-size: 14px;
   font-weight: 700;
@@ -314,7 +348,7 @@ body::before {
 }
 
 .work-entry:hover .work-logo-fallback {
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--accent-glow);
   border-color: var(--fg-dim);
   color: var(--fg);
 }
@@ -387,7 +421,7 @@ body::before {
 .work-company {
   font-size: 14px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   font-family: var(--helvetica);
   text-transform: none;
 }
@@ -428,7 +462,7 @@ body::before {
 
 .edu-entry .work-company {
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   font-family: var(--helvetica);
 }
 
@@ -467,7 +501,7 @@ body::before {
 
 .project-card:hover {
   border-color: var(--fg-dim);
-  background: #141414;
+  background: var(--card-hover);
 }
 
 .project-card:hover::before {
@@ -486,7 +520,7 @@ body::before {
 .project-name {
   font-size: 14px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   font-family: var(--helvetica);
 }
 
@@ -581,14 +615,14 @@ body::before {
   font-family: var(--helvetica);
   font-size: 16px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, 0.28);
+  text-decoration-color: var(--link-underline);
   text-underline-offset: 4px;
 }
 
 .blog-index-row:hover .blog-index-title {
-  text-decoration-color: rgba(255, 255, 255, 0.65);
+  text-decoration-color: var(--link-underline-hover);
 }
 
 .blog-index-date {
@@ -621,7 +655,7 @@ body::before {
 .blog-title {
   font-size: clamp(1.45rem, 4.5vw, 1.85rem);
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   letter-spacing: -0.02em;
   line-height: 1.25;
   margin-bottom: 18px;
@@ -647,7 +681,7 @@ body::before {
 .blog-h {
   font-size: 13px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--accent);
   letter-spacing: 0.08em;
   margin-top: 36px;
   margin-bottom: 14px;
@@ -663,7 +697,7 @@ body::before {
   display: block;
   border-radius: 8px;
   border: 1px solid var(--border);
-  background: #111111;
+  background: var(--bg-2);
 }
 
 .blog-figure figcaption {
@@ -727,7 +761,7 @@ body::before {
 .skill-tag:hover {
   color: var(--fg-muted);
   border-color: var(--fg-dim);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--accent-glow);
 }
 
 /* Responsive — tablet */

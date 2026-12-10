@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
 const EMAIL = "k.akhilesh20112024@gmail.com";
@@ -51,6 +52,43 @@ function IconX() {
   );
 }
 
+function IconSun() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.75"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden
+    >
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+    </svg>
+  );
+}
+
+function IconMoon() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.75"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden
+    >
+      <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+    </svg>
+  );
+}
+
 function IconMail() {
   return (
     <svg
@@ -73,6 +111,23 @@ function IconMail() {
 export function NavDock() {
   const pathname = usePathname();
   const homeActive = pathname === "/";
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
+
+  useEffect(() => {
+    const current = document.documentElement.getAttribute("data-theme");
+    setTheme(current === "light" ? "light" : "dark");
+  }, []);
+
+  function toggleTheme() {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    document.documentElement.setAttribute("data-theme", next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      /* ignore */
+    }
+  }
 
   return (
     <nav className="nav-dock" aria-label="Primary">
@@ -118,6 +173,15 @@ export function NavDock() {
       >
         <IconMail />
       </a>
+      <button
+        type="button"
+        className="nav-dock-item"
+        onClick={toggleTheme}
+        aria-label={theme === "dark" ? "switch to light theme" : "switch to dark theme"}
+        title={theme === "dark" ? "light" : "dark"}
+      >
+        {theme === "dark" ? <IconSun /> : <IconMoon />}
+      </button>
     </nav>
   );
 }
