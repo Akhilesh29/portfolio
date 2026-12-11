@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
 const EMAIL = "k.akhilesh20112024@gmail.com";
+const BMC = "https://buymeacoffee.com/akhilesh29";
 const GITHUB = "https://github.com/Akhilesh29";
 const LINKEDIN =
   "https://www.linkedin.com/in/akhilesh-kumar-meena-459640201/";
@@ -85,6 +86,25 @@ function IconMoon() {
       aria-hidden
     >
       <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+    </svg>
+  );
+}
+
+function IconCoffee() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.75"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden
+    >
+      <path d="M4 8h12v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8z" />
+      <path d="M8 4v2M12 4v2M16 8h1.5a2.5 2.5 0 0 1 0 5H16" />
     </svg>
   );
 }
@@ -182,6 +202,16 @@ export function NavDock() {
       >
         {theme === "dark" ? <IconSun /> : <IconMoon />}
       </button>
+      <a
+        href={BMC}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="nav-dock-item nav-dock-item-bmc"
+        aria-label="buy me a coffee"
+        title="buy me a coffee"
+      >
+        <IconCoffee />
+      </a>
     </nav>
   );
 }

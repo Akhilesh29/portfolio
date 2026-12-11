@@ -180,36 +180,6 @@ body::before {
   color: var(--accent);
 }
 
-.bmc-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-  padding: 8px 14px;
-  font-family: var(--helvetica);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: #1a1208;
-  background: #ffdd00;
-  border: 1px solid #e6c800;
-  border-radius: 999px;
-  box-shadow: 0 0 0 3px rgba(255, 221, 0, 0.18);
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-}
-
-.bmc-link::before {
-  content: "☕";
-  font-size: 14px;
-  line-height: 1;
-}
-
-.bmc-link:hover {
-  background: #ffe44d;
-  box-shadow: 0 0 0 4px rgba(255, 221, 0, 0.28);
-  transform: translateY(-1px);
-}
-
 /* Floating dock (bottom) */
 .nav-dock {
   position: fixed;
@@ -255,6 +225,16 @@ body::before {
 .nav-dock-item-active {
   background: var(--accent-dim);
   color: var(--accent);
+}
+
+.nav-dock-item-bmc {
+  color: #1a1208;
+  background: #ffdd00;
+}
+
+.nav-dock-item-bmc:hover {
+  color: #1a1208;
+  background: #ffe44d;
 }
 
 /* Section */
