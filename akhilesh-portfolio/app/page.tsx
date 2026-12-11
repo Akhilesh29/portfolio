@@ -110,6 +110,14 @@ export default function Home() {
             <p className="hi-line">
               Hi, <span className="hi-accent">Akhilesh</span> Here
             </p>
+            <a
+              href="https://buymeacoffee.com/akhilesh29"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bmc-link"
+            >
+              buy me a coffee
+            </a>
           </div>
           <a
             href="https://github.com/Akhilesh29"
