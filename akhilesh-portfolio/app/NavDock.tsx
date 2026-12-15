@@ -131,6 +131,7 @@ function IconMail() {
 export function NavDock() {
   const pathname = usePathname();
   const homeActive = pathname === "/";
+  const showCoffee = pathname?.startsWith("/projects") ?? false;
   const [theme, setTheme] = useState<"dark" | "light">("dark");
 
   useEffect(() => {
@@ -202,16 +203,18 @@ export function NavDock() {
       >
         {theme === "dark" ? <IconSun /> : <IconMoon />}
       </button>
-      <a
-        href={BMC}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="nav-dock-item nav-dock-item-bmc"
-        aria-label="buy me a coffee"
-        title="buy me a coffee"
-      >
-        <IconCoffee />
-      </a>
+      {showCoffee && (
+        <a
+          href={BMC}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="nav-dock-item nav-dock-item-bmc"
+          aria-label="buy me a coffee"
+          title="buy me a coffee"
+        >
+          <IconCoffee />
+        </a>
+      )}
     </nav>
   );
 }
