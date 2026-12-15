@@ -59,6 +59,7 @@ export default function ProjectsPage() {
               </div>
             </div>
             <p className="project-desc">{p.desc}</p>
+            {p.remark && <p className="project-remark">* {p.remark}</p>}
             <div className="project-tags">
               {p.tags.map((t) => (
                 <span key={t} className="tag">

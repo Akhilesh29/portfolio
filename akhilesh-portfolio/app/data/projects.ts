@@ -5,6 +5,7 @@ export type Project = {
   tags: string[];
   github: string;
   live: string | null;
+  remark?: string;
 };
 
 export const projects: Project[] = [
@@ -25,20 +26,29 @@ export const projects: Project[] = [
     live: "https://vyro-sooty.vercel.app",
   },
   {
-    slug: "upi-split",
-    name: "upi-split",
-    desc: "split the bill. skip the mdr",
-    tags: ["next.js", "typescript", "upi", "qr"],
-    github: "https://github.com/Akhilesh29/upi-split",
-    live: "https://upi-split-three.vercel.app/",
-  },
-  {
     slug: "work-queue",
     name: "work queue",
     desc: "a distributed background task processing system written in go. it handles job scheduling, retries, and worker orchestration at scale.",
     tags: ["golang", "redis", "queues", "background-jobs"],
     github: "https://github.com/Akhilesh29/work-queue",
     live: null,
+  },
+  {
+    slug: "sip-society",
+    name: "sip society",
+    desc: "order ahead, pay with upi, skip the queue: unhinged coffee for delhi ncr.",
+    tags: ["next.js", "typescript", "upi"],
+    github: "https://github.com/Akhilesh29/sip-society",
+    live: "https://sip-society-eta.vercel.app",
+    remark: "currently in building phase",
+  },
+  {
+    slug: "upi-split",
+    name: "upi-split",
+    desc: "split the bill. skip the mdr",
+    tags: ["next.js", "typescript", "upi", "qr"],
+    github: "https://github.com/Akhilesh29/upi-split",
+    live: "https://upi-split-three.vercel.app/",
   },
   {
     slug: "ride-sharing-system-design",
