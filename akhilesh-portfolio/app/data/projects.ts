@@ -10,6 +10,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "orbit",
+    name: "orbit",
+    desc: "ai-native crm for growing businesses.",
+    tags: ["next.js", "typescript", "prisma", "next-auth", "crm"],
+    github: "https://github.com/Akhilesh29/orbit",
+    live: "https://orbitcrm-in.vercel.app/",
+  },
+  {
     slug: "health-research-ai",
     name: "health research ai",
     desc: "enter symptoms and see possible illnesses plus nearby doctors, hospitals, and medical stores.",
