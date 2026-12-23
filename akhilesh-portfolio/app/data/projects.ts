@@ -15,7 +15,7 @@ export const projects: Project[] = [
     desc: "ai-native crm for growing businesses.",
     tags: ["next.js", "typescript", "prisma", "next-auth", "crm"],
     github: "https://github.com/Akhilesh29/orbit",
-    live: "https://orbitcrm-in.vercel.app/",
+    live: "https://orbitcrm.dpdns.org",
   },
   {
     slug: "health-research-ai",
